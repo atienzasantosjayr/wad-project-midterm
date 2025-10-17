@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact — Philippine Kitchen</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../Styles/styles.css">
+</head>
+
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <a class="logo" href="Home Page.html" aria-label="Philippine Kitchen home">
+          <img src="https://media.istockphoto.com/id/1427537500/vector/set-of-kitchen-utensils-in-a-kitchen-pot-icon-vector.jpg?s=612x612&w=0&k=20&c=CdY5uKHanM7YlH99nNUsCgRJej3xl44ySxkHZfCCBJk=" alt="Philippine Kitchen logo — spatula and tie">
+        </a>
+
+        <!-- replaced hgroup with header-level identity -->
+        <div class="site-identity">
+          <h1 class="site-title">Philippine Kitchen</h1>
+          <p class="site-subtitle">Simple recipes • Global flavors</p>
+        </div>
+      </div>
+
+      <input id="nav-toggle" class="nav-toggle" type="checkbox">
+      <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true"><span></span></label>
+
+      <nav class="nav-collapse" aria-label="Main navigation">
+        <label for="nav-toggle" class="nav-close" aria-hidden="true">✕</label>
+        <a href="Home Page.html">Home</a>
+        <a href="../Navigation/About.html">About</a>
+        <a href="../Navigation/Contact Page.html">Contact</a>
+      </nav>
+    </header>
+
+    <main class="mt-18">
+      <section class="grid-two">
+        <!-- LEFT: Contact Form -->
+        <article class="card" aria-labelledby="contact-heading">
+          <h2 id="contact-heading">Say hello — we love hearing from cooks</h2>
+          <p class="lead">
+            Questions, recipe tips, or collab ideas? Drop a clear note and we'll respond.
+            Tip: include a short subject line and your preferred contact method.
+          </p>
+
+          <form action="thankyou.html" method="get" aria-label="Contact form">
+            <fieldset>
+              <legend>Message Details</legend>
+              <label for="fback">Message</label>
+              <textarea id="fback" name="fback" placeholder="Tell us what's on your mind..." required></textarea>
+              <p class="hint">Be specific — e.g. “Question about ube halaya texture” or “Collab: recipe video”.</p>
+            </fieldset>
+
+            <fieldset class="row">
+              <legend>Personal Information</legend>
+              <div>
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" required>
+              </div>
+              <div>
+                <label for="name">Full name</label>
+                <input type="text" id="name" name="name" placeholder="First Last">
+              </div>
+            </fieldset>
+
+            <fieldset class="row">
+              <legend>Optional Contact</legend>
+              <div class="col-fixed">
+                <label for="phone">Phone (optional)</label>
+                <input type="tel" id="phone" name="phone" placeholder="+63 912 345 6789" pattern="^\\+?[0-9\\s\\-()]{7,20}$" aria-describedby="phone-hint">
+                <p id="phone-hint" class="hint">Optional — include country code. We'll only call if necessary.</p>
+              </div>
+            </fieldset>
+
+            <div class="align-right mt-6">
+              <button class="btn" type="submit">Send message</button>
+            </div>
+          </form>
+        </article>
+
+        <!-- RIGHT: Contact Information -->
+        <aside class="contact-card" aria-labelledby="right-contact">
+          <section class="contact-item" aria-labelledby="contact-info-label">
+            <h2 id="contact-info-label" class="label">Primary contact</h2>
+            <p><strong>Email:</strong> <a href="mailto:info@philippinekitchen.example">info@philippinekitchen.example</a></p>
+            <p><strong>Mobile:</strong> <a href="tel:+639123456789">+63 912 345 6789</a></p>
+            <p><strong>Landline:</strong> <a href="tel:+6321234567">(02) 1234-567</a></p>
+            <p class="hint"><strong>Office hours:</strong> Mon–Fri, 9:00 AM — 5:00 PM (PHT)</p>
+          </section>
+
+          <section class="contact-item" aria-labelledby="social-label">
+            <h2 id="social-label" class="label">Social</h2>
+            <ul class="social" role="list">
+              <li><a href="https://facebook.com/philippinekitchen" target="_blank" rel="noopener">Facebook</a></li>
+              <li><a href="https://instagram.com/philippinekitchen" target="_blank" rel="noopener">Instagram</a></li>
+              <li><a href="https://twitter.com/phil_kitchen" target="_blank" rel="noopener">X / Twitter</a></li>
+            </ul>
+          </section>
+
+          <section class="contact-item" aria-labelledby="office-label">
+            <h2 id="office-label" class="label">Visit</h2>
+            <address class="hint">123 Kain Street, Makati, Metro Manila</address>
+          </section>
+        </aside>
+      </section>
+    </main>
+
+    <footer>
+      <p>© <span id="year"></span> <strong>Philippine Kitchen</strong> — Help people cook better & promote Philippine recipes worldwide.</p>
+    </footer>
+  </div>
+
+  <script src="../../JS/javascript.js"></script>
+</body>
+</html>
